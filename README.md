@@ -48,7 +48,14 @@ php artisan test
 php artisan serve
 ```
 
-L'API est disponible à `http://localhost:8000/api`. Si Artisan demande de créer `database/database.sqlite`, confirmez.
+Le site est disponible à `http://localhost:8000` et l'API à `http://localhost:8000/api`.
+Si Artisan demande de créer `database/database.sqlite`, confirmez.
+
+## Interface web
+
+La page d'accueil propose une interface responsive pour parcourir les tournois, chercher par nom ou région,
+et filtrer par jeu. Elle charge ses données depuis les endpoints publics de l'API ; aucune étape de compilation
+JavaScript ni installation de Node.js n'est nécessaire.
 
 ## Comptes de test
 
